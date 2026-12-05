@@ -1,4 +1,4 @@
-# Hi, I'm Xavier 👋
+# Hi, I'm Xavier.
 
 High school student exploring Computer Science and software development.
 
